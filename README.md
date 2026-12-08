@@ -1,5 +1,57 @@
 <div align="center">
 
+```mermaid
+---
+config:
+  sankey:
+    width: 1000
+    height: 560
+    useMaxWidth: true
+    showValues: true
+    prefix: ""
+    suffix: " hours"
+    linkColor: gradient
+    nodeAlignment: justify
+    nodeWidth: 18
+    nodePadding: 16
+---
+sankey-beta
+
+Purple Team Program,Planning and Governance,15
+Purple Team Program,Threat Intelligence,15
+Purple Team Program,Telemetry Engineering,20
+Purple Team Program,Detection Validation,25
+Purple Team Program,Incident Response,15
+Purple Team Program,Metrics and Reporting,10
+
+Planning and Governance,Authorization and Scope,6
+Planning and Governance,Rules of Engagement,5
+Planning and Governance,Safety and Rollback,4
+
+Threat Intelligence,Adversary Profiles,5
+Threat Intelligence,ATT&CK Mapping,6
+Threat Intelligence,Scenario Prioritization,4
+
+Telemetry Engineering,Endpoint Telemetry,7
+Telemetry Engineering,Identity Telemetry,5
+Telemetry Engineering,Network Telemetry,5
+Telemetry Engineering,Cloud Telemetry,3
+
+Detection Validation,Atomic Tests,9
+Detection Validation,Detection Engineering,8
+Detection Validation,Retesting,5
+Detection Validation,Adversary Emulation,3
+
+Incident Response,Alert Triage,5
+Incident Response,Investigation,4
+Incident Response,Containment,3
+Incident Response,Recovery,3
+
+Metrics and Reporting,Coverage Assessment,4
+Metrics and Reporting,Response Metrics,3
+Metrics and Reporting,Remediation Tracking,3
+```
+
 # **`Awesome`** [Purple](https://www.checkpoint.com/cyber-hub/cyber-security/what-is-a-purple-team/) Teaming [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 </div>
 
